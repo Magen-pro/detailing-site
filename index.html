@@ -552,7 +552,6 @@
     color:#94A3B8;
     letter-spacing:.01em;
   }
-  .bf-req{ color:#DC2626; font-weight:700; }
 
   /* Section dividers — breaks 10 flat fields into 3 scannable groups */
   .bf-group{
@@ -1042,6 +1041,7 @@
     cursor:default;
     text-decoration:line-through;
   }
+  .bf-slots.bf-invalid .bf-slot:not(:disabled){ border-color:#FCA5A5; }
   .bf-slot-note{
     font-size:.78rem;
     color:#94A3B8;
@@ -1946,7 +1946,7 @@
           <div class="sm:col-span-2">
             <label for="bfName" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c.8-3.4 3.6-5 7-5s6.2 1.6 7 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-              Full name <span class="bf-req">*</span>
+              Full name
             </label>
             <input id="bfName" name="name" type="text" class="bf-input" placeholder="Your name" autocomplete="name" required>
             <p class="bf-err" data-err="name"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Please enter your name</p>
@@ -1955,7 +1955,7 @@
           <div class="sm:col-span-2">
             <label for="bfMobile" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l1.5 4.5-2.2 1.6a13 13 0 0 0 5.6 5.6l1.6-2.2L20 15v4a1.5 1.5 0 0 1-1.6 1.5C10.6 20 4 13.4 3.5 5.6A1.5 1.5 0 0 1 5 4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
-              Mobile number <span class="bf-req">*</span>
+              Mobile number
             </label>
             <input id="bfMobile" name="mobile" type="tel" inputmode="numeric" class="bf-input" placeholder="(555) 010-2847" autocomplete="tel" required>
             <p class="bf-err" data-err="mobile"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Enter a valid 10-digit phone number</p>
@@ -1964,7 +1964,7 @@
           <div class="sm:col-span-2">
             <label for="bfAddress" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.8"/></svg>
-              Street address <span class="bf-req">*</span>
+              Street address
             </label>
             <input id="bfAddress" name="address" type="text" class="bf-input" placeholder="412 Oak Street" autocomplete="address-line1" required>
             <p class="bf-err" data-err="address"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Please enter your street address</p>
@@ -1981,7 +1981,7 @@
           <div>
             <label for="bfCity" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M9 20l-5.5-2V5L9 7m0 13l6-2m-6 2V7m6 11l5.5 2V7L15 5m0 13V5M9 7l6-2" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-              City <span class="bf-req">*</span>
+              City
             </label>
             <input id="bfCity" name="city" type="text" class="bf-input" placeholder="e.g. Austin" autocomplete="address-level2" required>
             <p class="bf-err" data-err="city"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Please enter your city</p>
@@ -1990,7 +1990,7 @@
           <div class="bf-field">
             <label for="bfZip" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="1.5" stroke="currentColor" stroke-width="1.7"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-              ZIP code <span class="bf-req">*</span>
+              ZIP code
             </label>
             <input id="bfZip" name="zip" type="text" inputmode="numeric" maxlength="10" class="bf-input" placeholder="78701" autocomplete="postal-code" required>
             <p class="bf-err" data-err="zip"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Enter a valid ZIP code</p>
@@ -1999,7 +1999,7 @@
           <div class="sm:col-span-2 bf-field">
             <label for="bfState" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 4v16l7-3 9 3V4l-9 3-7-3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-              State <span class="bf-req">*</span>
+              State
             </label>
             <select id="bfState" name="state" class="bf-input bf-select" data-placeholder="Select state" required>
               <option value="" selected disabled>Select state</option>
@@ -2035,7 +2035,7 @@
           <div class="bf-field">
             <label for="bfVehicle" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 13l1.5-4.5A2 2 0 0 1 7.4 7h9.2a2 2 0 0 1 1.9 1.5L20 13m-16 0v5h2m-2-5h16m0 0v5h-2m-12 0h12m-12 0v1.5m12-1.5v1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Vehicle type <span class="bf-req">*</span>
+              Vehicle type
             </label>
             <select id="bfVehicle" name="vehicle" class="bf-input bf-select" data-placeholder="Select type" required>
               <option value="" selected disabled>Select type</option>
@@ -2071,7 +2071,7 @@
           <div class="sm:col-span-2 bf-field">
             <label for="bfService" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.4 5 5.6.6-4.2 3.7 1.2 5.5L12 15l-5 2.8 1.2-5.5L4 8.6 9.6 8 12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
-              Service <span class="bf-req">*</span>
+              Service
             </label>
             <select id="bfService" name="service" class="bf-input bf-select" required>
               <option>Exterior Detail</option>
@@ -2083,23 +2083,25 @@
           <div class="sm:col-span-2 bf-field">
             <label for="bfDateBtn" class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M4 9.5h16M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              Preferred date <span class="bf-opt-tag">Optional</span>
+              Preferred date
             </label>
             <input id="bfDate" name="date" type="hidden">
             <button type="button" id="bfDateBtn" class="bf-combo is-empty" aria-haspopup="dialog" aria-expanded="false">
               <span class="bf-combo-text">Choose a date</span>
               <svg class="bf-combo-cal" width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M4 9.5h16M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </button>
+            <p class="bf-err" data-err="date"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Please choose a date</p>
           </div>
 
           <div class="sm:col-span-2">
             <label class="bf-label">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l2.8 1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-              Preferred time <span class="bf-opt-tag">Optional</span>
+              Preferred time
             </label>
             <input id="bfTime" name="time" type="hidden">
             <div id="bfSlots" class="bf-slots" role="group" aria-label="Preferred time slot"></div>
-            <p id="bfSlotNote" class="bf-slot-note">Pick a date first to see which slots are still open today.</p>
+            <p id="bfSlotNote" class="bf-slot-note">Pick a date first to see which slots are still open.</p>
+            <p class="bf-err" data-err="time"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5v5.5M12 16.2v.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Please pick a time slot</p>
           </div>
 
           <div class="sm:col-span-2">
@@ -2582,6 +2584,7 @@
         bfDate.value = b.dataset.iso;
         dateLbl.textContent = pretty(d);
         dateBtn.classList.remove('is-empty');
+        dateBtn.classList.remove('bf-invalid');
         drawSlots();
         closeCal();
         dateBtn.focus();
@@ -2655,7 +2658,7 @@
         const already = b.classList.contains('is-sel');
         slotWrap.querySelectorAll('.bf-slot').forEach(x => x.classList.remove('is-sel'));
         if (already) { bfTime.value = ''; }
-        else { b.classList.add('is-sel'); bfTime.value = label12(s); }
+        else { b.classList.add('is-sel'); bfTime.value = label12(s); slotWrap.classList.remove('bf-invalid'); }
       });
       slotWrap.appendChild(b);
     });
@@ -2738,6 +2741,11 @@
     }
     if (n === 2) {
       setInvalid(f.vehicle, !f.vehicle.value);      ok = ok && !!f.vehicle.value;
+      // date & time live in hidden inputs — flag their visible controls instead
+      dateBtn.classList.toggle('bf-invalid', !bfDate.value);
+      ok = ok && !!bfDate.value;
+      slotWrap.classList.toggle('bf-invalid', !bfTime.value);
+      ok = ok && !!bfTime.value;
     }
     if (!ok) {
       const bad = bookForm.querySelector('.bf-invalid');
